@@ -1,0 +1,5 @@
+"product_category","description","temp_min_c","temp_max_c","max_excursion_minutes"
+"CHILLED_PHARMA","Vaccines, insulin and biologics stored at 2-8 C","2.0","8.0","10"
+"FROZEN_BIOLOGIC","Frozen biologics and cell products","-25.0","-15.0","10"
+"CRT_PHARMA","Controlled room temperature medicines","15.0","25.0","30"
+"CLINICAL_SAMPLES","Clinical trial and diagnostic samples","2.0","8.0","20"
